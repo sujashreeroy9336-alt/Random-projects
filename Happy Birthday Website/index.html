@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday ✦</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HOME PAGE -->
+
+    <section id="homePage">
+
+        <h1>HAPPY BIRTHDAY SKIBIDI!!</h1>
+
+        <p>
+            Compiled a collection of your favorite characters to celebrate your birthday. <br> 
+            Click the button below to open the deck and choose a card to reveal your birthday message.
+        </p>
+
+        <button id="openDeckBtn" onclick="openDeck()">
+            Show Me The Characters!
+        </button>
+
+    </section>
+
+    <!-- CHARACTER PAGE -->
+
+    <section id="deckPage">
+        <h1 class="page-title">Choose A Card</h1>
+        <div class="deck">
+
+            <!--SYLUS-->
+            <div class="character-wrapper">
+
+                <div class="card" onclick="showCharacter('sylus', this)">
+            
+                    <div class="card-inner">
+            
+                        <div class="card-front">
+            
+                            <img src="images/sylusfront.jpg">
+            
+                            <div class="tarot-title">
+                                SYLUS   
+                            </div>
+            
+                        </div>
+            
+                        <div class="card-back">
+            
+                            <img src="images/sylusback.jpg">
+            
+                        </div>
+            
+                    </div>
+            
+                </div>
+            
+                <div class="message-panel"></div>
+            
+            </div>
+
+            <!--NIGHTWING-->
+            <div class="character-wrapper">
+
+                <div class="card" onclick="showCharacter('night', this)">
+            
+                    <div class="card-inner">
+            
+                        <div class="card-front">
+            
+                            <img src="images/nightfront.jpg">
+            
+                            <div class="tarot-title">
+                                NIGHTWING   
+                            </div>
+            
+                        </div>
+            
+                        <div class="card-back">
+            
+                            <img src="images/nightback.jpg">
+            
+                        </div>
+            
+                    </div>
+            
+                </div>
+            
+                <div class="message-panel"></div>
+            
+            </div>
+
+            <!--ZUKO-->
+            <div class="character-wrapper">
+
+                <div class="card" onclick="showCharacter('zuko', this)">
+            
+                    <div class="card-inner">
+            
+                        <div class="card-front">
+            
+                            <img src="images/zukofront.jpg">
+            
+                            <div class="tarot-title">
+                                ZUKO   
+                            </div>
+            
+                        </div>
+            
+                        <div class="card-back">
+            
+                            <img src="images/zukoback.jpg">
+            
+                        </div>
+            
+                    </div>
+            
+                </div>
+            
+                <div class="message-panel"></div>
+            
+            </div>
+
+            <!--SCAR-->
+            <div class="character-wrapper">
+
+                <div class="card" onclick="showCharacter('scar', this)">
+            
+                    <div class="card-inner">
+            
+                        <div class="card-front">
+            
+                            <img src="images/scarfront.jpg">
+            
+                            <div class="tarot-title">
+                                SCAR
+                            </div>
+            
+                        </div>
+            
+                        <div class="card-back">
+            
+                            <img src="images/scarback.jpg">
+            
+                        </div>
+            
+                    </div>
+            
+                </div>
+            
+                <div class="message-panel"></div>
+            
+            </div>
+
+            <!--BLADE-->
+            <div class="character-wrapper">
+
+                <div class="card" onclick="showCharacter('blade', this)">
+            
+                    <div class="card-inner">
+            
+                        <div class="card-front">
+            
+                            <img src="images/bladefront.jpg">
+            
+                            <div class="tarot-title">
+                                BLADE
+                            </div>
+            
+                        </div>
+            
+                        <div class="card-back">
+            
+                            <img src="images/bladeback.jpg">
+            
+                        </div>
+            
+                    </div>
+            
+                </div>
+            
+                <div class="message-panel"></div>
+            
+            </div>
+
+            <!--Neuvillette-->
+            <div class="character-wrapper">
+
+                <div class="card" onclick="showCharacter('neuvillette', this)">
+            
+                    <div class="card-inner">
+            
+                        <div class="card-front">
+            
+                            <img src="images/neuvifront.jpg">
+            
+                            <div class="tarot-title">
+                                NEUVILLETTLE
+                            </div>
+            
+                        </div>
+            
+                        <div class="card-back">
+            
+                            <img src="images/neuviback.jpg">
+            
+                        </div>
+            
+                    </div>
+            
+                </div>
+            
+                <div class="message-panel"></div>
+            
+            </div>
+
+            <!--WRIOTHESLEY-->
+            <div class="character-wrapper">
+
+                <div class="card" onclick="showCharacter('wriothesley', this)">
+            
+                    <div class="card-inner">
+            
+                        <div class="card-front">
+            
+                            <img src="images/wriofront.jpg">
+            
+                            <div class="tarot-title">
+                                WRIOTHESLEY
+                            </div>
+            
+                        </div>
+            
+                        <div class="card-back">
+            
+                            <img src="images/wrioback.jpg">
+            
+                        </div>
+            
+                    </div>
+            
+                </div>
+            
+                <div class="message-panel"></div>
+            
+            </div>
+
+            <!--Dan Heng IL-->
+            <div class="character-wrapper">
+
+                <div class="card" onclick="showCharacter('dan', this)">
+            
+                    <div class="card-inner">
+            
+                        <div class="card-front">
+            
+                            <img src="images/danfront.jpg">
+            
+                            <div class="tarot-title">
+                                DAN HENG   
+                            </div>
+            
+                        </div>
+            
+                        <div class="card-back">
+            
+                            <img src="images/danback.jpg">
+            
+                        </div>
+            
+                    </div>
+            
+                </div>
+            
+                <div class="message-panel"></div>
+            
+            </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
